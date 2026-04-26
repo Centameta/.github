@@ -1,8 +1,10 @@
 ## Hi there 👋
 
-🙋‍♀️ Here we are.
+🙋‍♀️ Centameta is a journey. Welcome aboard.
 
 🍿 Working hard is getting fun.
 
-🧙 Remember, you can do mighty things with the power of [Markdown](https://docs.github.com/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
+🧙 Remember, you we are here for a reason. Helping people, making thigs better, sometimes the best.
+
+
 
